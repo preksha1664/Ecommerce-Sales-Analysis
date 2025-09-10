@@ -3,17 +3,6 @@
 This project showcases the analysis of **eCommerce sales data** for multiple platforms. The dataset includes order information, customer demographics, product details, and shipping information. The goal is to explore patterns in sales, customer behavior, and delivery trends using **Excel** or other analytical tools.
 
 
-
-## 🧾 Table of Contents
-
-* [About the Project](#about-the-project)
-* [Dataset Description](#dataset-description)
-* [Features and Insights](#features-and-insights)
-* [Tools Used](#tools-used)
-* [How to Use](#how-to-use)
-
-
-
 ## 📌 About the Project
 
 This project is designed to analyze **sales transactions** across various eCommerce platforms such as **Myntra**, **Ajio**, **Amazon**, **Flipkart**, and **Meesho**. The dataset includes details such as:
@@ -88,23 +77,3 @@ The dataset consists of transaction records with the following columns:
 * **Python** (optional for advanced analysis and visualizations, using libraries such as Pandas and Matplotlib)
 
 ---
-
-## 🚀 How to Use
-
-1. Clone this repository:
-
-   ```bash
-   git clone https://github.com/your-username/eCommerce-Sales-Data-Analysis.git
-   ```
-
-2. Open the dataset file:
-
-   * `eCommerce_Sales_Data.xlsx`
-   * You can use Excel, Google Sheets, or a Python environment.
-
-3. Explore the sheets:
-
-   * **Raw Data**: View and analyze the raw transaction data.
-   * **Sales Analysis**: Pivot tables and charts summarizing sales insights.
-   * **Regional Trends**: Analysis of shipping and customer location.
-
